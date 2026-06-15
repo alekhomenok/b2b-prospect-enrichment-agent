@@ -1,0 +1,31 @@
+# --- Secrets / sessions (NEVER commit) ---
+*.json
+*cookies*
+*session*
+.env
+.env.*
+*.pem
+*.key
+
+# --- Real prospect data (privacy) ---
+inputs/*
+outputs/*
+master/*
+!inputs/.gitkeep
+!outputs/.gitkeep
+!master/.gitkeep
+# the fictional sample is allowed:
+!inputs/example_input.xlsx
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
